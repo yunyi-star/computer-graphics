@@ -1,18 +1,19 @@
-# Installers & third-party archives (download from official sources)
+# Installers & third-party archives (keep repo clean)
 *.msi
 *.exe
 *.zip
 *.7z
 *.rar
 
-# CMake / build outputs
+# Build outputs & raw uncompressed captures
 build/
+build-*/
 out/
 cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
+*.bmp
 
 # Compiled objects & binaries
 *.o
