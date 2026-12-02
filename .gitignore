@@ -1,0 +1,40 @@
+# Installers & third-party archives (download from official sources)
+*.msi
+*.exe
+*.zip
+*.7z
+*.rar
+
+# CMake / build outputs
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled objects & binaries
+*.o
+*.obj
+*.lib
+*.a
+*.dll
+*.so
+*.pdb
+*.ilk
+*.exp
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# OS / Office temp
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
